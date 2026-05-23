@@ -53,3 +53,10 @@ I want to look up a customer’s registration status or clear an active session 
 So that I can fix client issues instantly while communicating with them in real-time.
 🚀 Project Feature Summary
 The management layout of the SkyNovaTech platform relies on Role-Based Access Control (RBAC) middleware.
+
+
+🚀 Summary of Project Features
+The SkyNova Tech Company Bot is a centralized utility bot engineered to bridge team interaction and automation. Its primary pillars include:
+High Scalability: Code is written with split commands (modularization) instead of one giant file.
+State Management: Equipped to handle multi-step user conversations (wizards/scenes) for complex forms or support tickets.
+Secure Permissions: Built-in middleware to verify if a user's ID belongs to a designated Staff Member before executing sensitive administrative commands.
